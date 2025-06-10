@@ -9,6 +9,7 @@
 - [클라우드&로컬 부하 테스트](https://github.com/SeongJongHo/HobbyTalk/wiki/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C&%EB%A1%9C%EC%BB%AC-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 ### 🔧 트러블슈팅
+- [세션 동기화 문제](https://github.com/SeongJongHo/HobbyTalk/wiki/%EC%84%B8%EC%85%98-%EB%8F%99%EA%B8%B0%ED%99%94-%EB%AC%B8%EC%A0%9C)
 
 
 
