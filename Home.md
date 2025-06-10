@@ -6,6 +6,7 @@
 
 ### 📜 기술 문서
 - [대용량 배치 처리](https://github.com/SeongJongHo/HobbyTalk/wiki/%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%B0%B0%EC%B9%98-%EC%B2%98%EB%A6%AC)
+- [클라우드&로컬 부하 테스트](https://github.com/SeongJongHo/HobbyTalk/wiki/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C&%EB%A1%9C%EC%BB%AC-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 ### 🔧 트러블슈팅
 
